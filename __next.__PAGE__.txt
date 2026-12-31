@@ -1,6 +1,41 @@
 1:"$Sreact.fragment"
-2:I[43114,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/16msb34fow02v.js","/_next/static/chunks/0clqnlu4j_0g3.js"],"BloubApp"]
-3:I[97367,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
-4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[[["$","h1",null,{"className":"sr-only","children":"bloub — animated SVG bot avatar studio for React"}],["$","p",null,{"className":"sr-only","children":"Customise body shapes and colours, edit animation timelines, and export SVG, PNG, GIF, or MP4. A React port of the open-source bloub project."}],["$","div",null,{"id":"app","children":["$","$L2",null,{}]}]],[["$","script","script-0",{"src":"/_next/static/chunks/16msb34fow02v.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0clqnlu4j_0g3.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"QmoVnyUpH6xjqr_9NRHzF"}
-5:null
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/2-ue40fbvxqhl.js"
+6:I[22016,["$2","$5"],""]
+a:"/_next/static/chunks/3_36o7-krlkqm.js"
+b:"/_next/static/chunks/0pv5x-ennek30.js"
+c:I[43114,["$2","$a","$b"],"BloubApp"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+:HL["/_next/static/chunks/2_n07ve2yq5lb.css","style"]
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","h1",null,{"className":"sr-only","children":"bloub — animated SVG bot avatar studio for React"}],["$","p",null,{"className":"sr-only","children":"Customise body shapes and colours, edit animation timelines, and export SVG, PNG, GIF, or MP4. A React port of the open-source bloub project."}],["$","div",null,{"id":"app","children":["$","$Lc",null,{}]}]],[["$","script","script-0",{"src":"/_next/static/chunks/3_36o7-krlkqm.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0pv5x-ennek30.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2_n07ve2yq5lb.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://bloub-react.shunquan.wang/#website\",\"url\":\"https://bloub-react.shunquan.wang\",\"name\":\"bloub-react\",\"description\":\"React studio for the bloub SVG avatar: customise shapes and colours, edit animation timelines, and export SVG, PNG, GIF, or MP4. A React port of jeremy-prt/bloub.\",\"inLanguage\":[\"en\",\"fr\",\"zh\"],\"publisher\":{\"@type\":\"Person\",\"name\":\"Shunquan Wang\",\"url\":\"https://github.com/ShunquanWang\"}},{\"@type\":\"SoftwareApplication\",\"name\":\"bloub-react\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"Web\",\"url\":\"https://bloub-react.shunquan.wang\",\"description\":\"React studio for the bloub SVG avatar: customise shapes and colours, edit animation timelines, and export SVG, PNG, GIF, or MP4. A React port of jeremy-prt/bloub.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"},\"codeRepository\":\"https://github.com/ShunquanWang/bloub-react\"}]}"}}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"style":{"padding":"2rem","fontFamily":"system-ui, sans-serif"},"children":[["$","h1",null,{"children":"404 — page not found"}],["$","p",null,{"children":["That URL is not part of ","bloub-react","."," ",["$","$L6",null,{"href":"/","children":"Back to the bloub studio"}]]}]]}],[]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f9f9f9","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0a0a0a","media":"(prefers-color-scheme: dark)"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"bloub — animated SVG bot avatar"}],["$","meta","1",{"name":"description","content":"React studio for the bloub SVG avatar: customise shapes and colours, edit animation timelines, and export SVG, PNG, GIF, or MP4. A React port of jeremy-prt/bloub."}],["$","meta","2",{"name":"application-name","content":"bloub-react"}],["$","link","3",{"rel":"author","href":"https://github.com/ShunquanWang"}],["$","meta","4",{"name":"author","content":"Shunquan Wang"}],["$","meta","5",{"name":"keywords","content":"bloub,bloub-react,SVG,avatar,animation,morphing,React,x.ai,bot,GIF export"}],["$","meta","6",{"name":"creator","content":"Shunquan Wang"}],["$","meta","7",{"name":"publisher","content":"Shunquan Wang"}],["$","meta","8",{"name":"robots","content":"index, follow"}],["$","meta","9",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","10",{"name":"category","content":"technology"}],["$","meta","11",{"name":"github:repo","content":"https://github.com/ShunquanWang/bloub-react"}],["$","link","12",{"rel":"canonical","href":"https://bloub-react.shunquan.wang"}],["$","meta","13",{"property":"og:title","content":"bloub — animated SVG bot avatar"}],["$","meta","14",{"property":"og:description","content":"React studio for the bloub SVG avatar: customise shapes and colours, edit animation timelines, and export SVG, PNG, GIF, or MP4. A React port of jeremy-prt/bloub."}],["$","meta","15",{"property":"og:url","content":"https://bloub-react.shunquan.wang"}],["$","meta","16",{"property":"og:site_name","content":"bloub-react"}],["$","meta","17",{"property":"og:locale","content":"en_US"}],["$","meta","18",{"property":"og:image","content":"https://bloub-react.shunquan.wang/logo.png"}],"$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22"]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$8"}},"u":"$@24","b":"zZ2Catq4LNyZ7w72SUujY"}
+25:I[27201,["$2"],"IconMark"]
+f:null
+15:["$","meta","19",{"property":"og:image:width","content":"1200"}]
+16:["$","meta","20",{"property":"og:image:height","content":"630"}]
+17:["$","meta","21",{"property":"og:image:alt","content":"bloub — animated SVG bot avatar"}]
+18:["$","meta","22",{"property":"og:locale:alternate","content":"fr_FR"}]
+19:["$","meta","23",{"property":"og:locale:alternate","content":"zh_CN"}]
+1a:["$","meta","24",{"property":"og:type","content":"website"}]
+1b:["$","meta","25",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","26",{"name":"twitter:title","content":"bloub — animated SVG bot avatar"}]
+1d:["$","meta","27",{"name":"twitter:description","content":"React studio for the bloub SVG avatar: customise shapes and colours, edit animation timelines, and export SVG, PNG, GIF, or MP4. A React port of jeremy-prt/bloub."}]
+1e:["$","meta","28",{"name":"twitter:image","content":"https://bloub-react.shunquan.wang/logo.png"}]
+1f:["$","link","29",{"rel":"icon","href":"/favicon.ico"}]
+20:["$","link","30",{"rel":"icon","href":"/logo.png","type":"image/png"}]
+21:["$","link","31",{"rel":"apple-touch-icon","href":"/logo.png"}]
+22:["$","$L25","32",{}]
+8:300
+24:true
+8:C
+7:"$undefined"
+23:"$undefined"
+10:"$undefined"
