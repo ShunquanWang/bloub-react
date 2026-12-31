@@ -38,6 +38,12 @@ jobs:
       - name: Install dependencies
         run: yarn --frozen-lockfile
 
+      - name: Check npm publish auth
+        run: yarn npm whoami --publish
+        env:
+          YARN_NPM_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          YARN_NPM_PUBLISH_REGISTRY: https://registry.npmjs.org
+
       - name: Create Release Pull Request or publish to npm
         id: changesets
         uses: changesets/action@v2
