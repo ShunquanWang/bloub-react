@@ -1,5 +1,11 @@
 # bloub-react
 
+## 1.0.1
+
+### Patch Changes
+
+- [`4aa463d`](https://github.com/ShunquanWang/bloub-react/commit/4aa463dad733eb5169552a2b0f913c01cfa7ae48) Thanks [@ShunquanWang](https://github.com/ShunquanWang)! - Refresh the package README with install, playback, and props docs, and update the library toolchain.
+
 ## 1.0.0
 
 ### Major Changes
