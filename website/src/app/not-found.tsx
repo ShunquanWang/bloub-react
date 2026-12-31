@@ -1,5 +1,5 @@
-import type { Metadata } from 'next';
 import type { FC } from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SITE_NAME } from '@/config/site';
 

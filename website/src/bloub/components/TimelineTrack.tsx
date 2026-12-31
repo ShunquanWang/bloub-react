@@ -390,7 +390,7 @@ export function TimelineTrack({
     <div className="relative flex-1">
       <div
         ref={trackRef}
-        className="h-full overflow-x-auto overflow-y-hidden [scrollbar-width:none]"
+        className="h-full [scrollbar-width:none] overflow-x-auto overflow-y-hidden"
         onScroll={onScroll}
         onWheel={onWheel}
       >

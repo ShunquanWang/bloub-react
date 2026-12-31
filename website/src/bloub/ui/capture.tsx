@@ -431,8 +431,8 @@ export async function ouvreCycle(
  * n'en a pas — donc l'ordre du document suffit a les identifier.
  */
 function matricesDesYeux(svg: SVGSVGElement) {
-  return [...svg.querySelectorAll('mask [transform]')].map(
-    (e) => e.getAttribute('transform')!
+  return [...svg.querySelectorAll('mask [transform]')].map((e) =>
+    e.getAttribute('transform')!
   );
 }
 

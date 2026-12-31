@@ -31,25 +31,26 @@
   },
   "dependencies": {
     "bloub-react": "workspace:*",
-    "mediabunny": "^1.54.0",
-    "next": "^16.2.4",
-    "postcss": "^8.5.10",
-    "react": "^19.2.5",
-    "react-dom": "^19.2.5",
-    "tailwindcss": "^4.2.4"
+    "mediabunny": "^1.66.8",
+    "next": "^16.5.3",
+    "postcss": "^8.5.35",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@hyperse/eslint-config-hyperse": "^1.7.2",
-    "@hyperse/next-config": "^1.0.7",
-    "@tailwindcss/postcss": "^4.2.4",
-    "@types/node": "^25.6.0",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
+    "@hyperse/eslint-config-hyperse": "^2.1.0",
+    "@hyperse/next-config": "^1.0.9",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "cross-env": "^10.1.0",
-    "eslint": "^10.2.1",
-    "lint-staged": "^16.4.0",
+    "eslint": "^10.17.0",
+    "lint-staged": "^17.7.1",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.5",
-    "zod": "^4.3.6"
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
   }
 }

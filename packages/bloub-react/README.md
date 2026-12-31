@@ -63,27 +63,27 @@ Omit the animation loop and render one exact time:
 
 ## Props
 
-| Prop | Type | Default | Description |
-| --- | --- | --- | --- |
-| `size` | `number` | `320` | SVG side length (CSS px) |
-| `shape` | `string` | `"cercle"` | Body shape id (`SHAPES`) |
-| `color` | `string` | `"encre"` | Ink / fill id (`COLORS`) |
-| `expression` | `string` | `"neutre"` | Rest face id (`EXPRESSIONS`) |
-| `paper` | `string` | `"#f9f9f9"` | Background CSS color |
-| `cycle` | `Block[]` | default montage | Timeline blocks (`state` + `duration`) |
-| `block` | `number` | `0` | Controlled block index |
-| `onBlockChange` | `(n) => void` | — | Block change callback |
-| `state` | `StateId` | `"idle"` | Controlled / fixed state |
-| `onStateChange` | `(s) => void` | — | State change callback |
-| `playing` | `boolean` | `false` | Advance through `cycle` |
-| `onPlayingChange` | `(p) => void` | — | Playing change callback |
-| `elapsed` | `number` | `0` | Time within current block (s) |
-| `onElapsedChange` | `(t) => void` | — | Elapsed callback |
-| `frozenAt` | `number` | — | Freeze at absolute time (s); no RAF |
-| `follow` | `boolean` | `false` | Eyes track the pointer |
-| `gaze` | `GazeScript \| null` | `null` | Scripted look `(t) => Look` |
-| `className` / `style` | — | — | Root `<svg>` |
-| `aria-label` | `string` | `"Animated bot avatar"` | Accessible name |
+| Prop                  | Type                 | Default                 | Description                            |
+| --------------------- | -------------------- | ----------------------- | -------------------------------------- |
+| `size`                | `number`             | `320`                   | SVG side length (CSS px)               |
+| `shape`               | `string`             | `"cercle"`              | Body shape id (`SHAPES`)               |
+| `color`               | `string`             | `"encre"`               | Ink / fill id (`COLORS`)               |
+| `expression`          | `string`             | `"neutre"`              | Rest face id (`EXPRESSIONS`)           |
+| `paper`               | `string`             | `"#f9f9f9"`             | Background CSS color                   |
+| `cycle`               | `Block[]`            | default montage         | Timeline blocks (`state` + `duration`) |
+| `block`               | `number`             | `0`                     | Controlled block index                 |
+| `onBlockChange`       | `(n) => void`        | —                       | Block change callback                  |
+| `state`               | `StateId`            | `"idle"`                | Controlled / fixed state               |
+| `onStateChange`       | `(s) => void`        | —                       | State change callback                  |
+| `playing`             | `boolean`            | `false`                 | Advance through `cycle`                |
+| `onPlayingChange`     | `(p) => void`        | —                       | Playing change callback                |
+| `elapsed`             | `number`             | `0`                     | Time within current block (s)          |
+| `onElapsedChange`     | `(t) => void`        | —                       | Elapsed callback                       |
+| `frozenAt`            | `number`             | —                       | Freeze at absolute time (s); no RAF    |
+| `follow`              | `boolean`            | `false`                 | Eyes track the pointer                 |
+| `gaze`                | `GazeScript \| null` | `null`                  | Scripted look `(t) => Look`            |
+| `className` / `style` | —                    | —                       | Root `<svg>`                           |
+| `aria-label`          | `string`             | `"Animated bot avatar"` | Accessible name                        |
 
 Full JSDoc: [`src/BloubBot.tsx`](./src/BloubBot.tsx).
 

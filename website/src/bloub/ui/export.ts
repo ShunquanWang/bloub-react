@@ -60,11 +60,7 @@ export type ActionId = 'png' | 'svg' | 'anime' | 'gif' | 'copie' | 'copieSvg';
 
 /** Ce qu'on fait de l'image une fois produite. */
 export type ModeExport =
-  | 'telecharge'
-  | 'anime'
-  | 'gif'
-  | 'copieImage'
-  | 'copieTexte';
+  'telecharge' | 'anime' | 'gif' | 'copieImage' | 'copieTexte';
 
 export interface ActionExport {
   id: ActionId;
